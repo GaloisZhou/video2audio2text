@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.Python
+env/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# MoviePy / FFmpeg temp files
+*TEMP_MPY*
+*.log
+
+# Local outputs (optional)
+# *.mp3
+# *.wav
+# *.srt
+# *.vtt
+# *.json

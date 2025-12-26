@@ -1,0 +1,4 @@
+moviepy
+faster-whisper
+opencc-python-reimplemented
+tqdm
